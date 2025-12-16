@@ -1,0 +1,15 @@
+.authWrapper{
+    min-height : 100vh;
+    width : 100%;
+    background-color : rgb(218, 67, 155);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.authWrapper .nav-pills .nav-link{
+    border-radius : 20px;
+}
+.AuthCard{
+    width : 90%;
+    max-width : 600px;
+}
